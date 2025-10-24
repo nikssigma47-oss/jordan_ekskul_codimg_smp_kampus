@@ -1,0 +1,23 @@
+nav u1 {
+    list-style:none;
+    display:flex;
+    judtify-content:center;
+    background-color: blue;
+    padding: 10 px;
+    margin:0;
+}
+
+nav u1 li {
+    margin: 0 p 15 x;
+}
+
+nav ul li a {
+    text-decoration: none;
+color:brown;
+    font font-weight: bold;
+}
+
+nav u1 li a;hover,
+nav u1 li a.active {
+    color: rbg(208,208,214)
+} 
